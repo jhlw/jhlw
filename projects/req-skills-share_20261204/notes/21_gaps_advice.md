@@ -1,0 +1,1 @@
+归纳四个缺口。一是确定性测算，增值比、P50 P90、瓶颈排名这类脚本平台没有等价物；二是 SDD 全链落盘，从宪法到 spec 到 clarify 到 plan 到 tasks 到 issues 销号，平台有设计编排但没这条链；三是咨询方法论，MECE、问题树、Dummy Page；四是 ADR 决策记录加硬门禁。建议优先补 process-mapper 和 database-designer，因为脚本确定性平台无等价；speckit 的思想可以借鉴到 RAT 需求项体系；汇报侧 ccb-fintech-ppt 已够用，方法论侧引入 mckinsey。最后记住组合拳：平台技能强在知识库、模板、RAT 接口，开源技能强在机制和纪律，两者互补不互斥。

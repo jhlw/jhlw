@@ -1,0 +1,1898 @@
+{
+  "schema": "ppt-master.svg-quality-report.v1",
+  "stage": "final",
+  "target": "D:\\Download\\Python\\projects\\req-skills-share_20261204",
+  "source_fingerprint": {
+    "algorithm": "sha256",
+    "digest": "25c7e53075b3e1a0c2c821f7659d8b54aa37fa77a6745c17a3665bcac487a1da",
+    "file_count": 26,
+    "files": [
+      {
+        "file": "01_cover.svg",
+        "sha256": "92e67c0a902bcb7ec553450efb24c4e73a011c3723370150787de7b90f308b65"
+      },
+      {
+        "file": "02_skill_map.svg",
+        "sha256": "fa07c68f52dbdfa97b539ee257417500a58c5f3156a7582596b3ecfdadaf948e"
+      },
+      {
+        "file": "03_grilling.svg",
+        "sha256": "4a33fe35f099906eaf66a1dbdd961d5e834bb50c90088fe546b25481be43ee47"
+      },
+      {
+        "file": "04_req_grilling_pm.svg",
+        "sha256": "0199a8a0a125547059ee99edbc90a3a1337f438e5b6f48bb42b299b5fc1179c1"
+      },
+      {
+        "file": "05_domain_modeling.svg",
+        "sha256": "84c4924319fcc5a2af0cd9d293bd913e88d4d099a4b59552febc9e7fd37a22d9"
+      },
+      {
+        "file": "06_process_database.svg",
+        "sha256": "b2b7572786de519868bd65b2562935ac448e1b0d879b0933b6e2971134b4f746"
+      },
+      {
+        "file": "07_speckit.svg",
+        "sha256": "4d12d7212816f8e4a749920ac02da266f956c2d83b6ced8955f6c395079863bd"
+      },
+      {
+        "file": "08_brainstorm_mckinsey.svg",
+        "sha256": "e7bd5901129c67c1dbdabbe01765644a189134e9ab96758d1ea0065c50e91733"
+      },
+      {
+        "file": "09_benchmark_intro.svg",
+        "sha256": "b8795ca104e18343c9594e671a770c560d913c7ddaf1aaee70ba61703ccc7281"
+      },
+      {
+        "file": "10_seven_stages.svg",
+        "sha256": "c47351b12d55267420364e9313f51719b2275ff64c616cea39ef0274bb83df0f"
+      },
+      {
+        "file": "11_stage0_intake.svg",
+        "sha256": "fa3ccb38f2f102515581492bc2fec530209b841abbac50ce53614d58b0eeaaf9"
+      },
+      {
+        "file": "12_stage1_grilling.svg",
+        "sha256": "602de9a8f97b6b6a38352789156da34b0e4a9aadabda51e9e23831c82857d5df"
+      },
+      {
+        "file": "13_stage2_solution.svg",
+        "sha256": "f8217880304aba7982beb9f2d6f2a841b8910c96189bb417fda2281e40b08021"
+      },
+      {
+        "file": "14_stage3_verify.svg",
+        "sha256": "c33050d869c644339dc5db645d6760b76199b93d6b047d9578aa069e9c1c34b0"
+      },
+      {
+        "file": "15_stage4_prototype.svg",
+        "sha256": "d462135bc68e2ad498833b74b0b6eb74bf56869fa2614863260257912505a5db"
+      },
+      {
+        "file": "16_stage5_report.svg",
+        "sha256": "5d14c2116bb6815eb9da08271de3bd8234bc3946b39e8338bfb6f659cd5f8e55"
+      },
+      {
+        "file": "17_stage67_prd.svg",
+        "sha256": "a8981065167371af16abdcc2d76166ffc8c0425f9028047188faaa081d4f962e"
+      },
+      {
+        "file": "18_platform_overview.svg",
+        "sha256": "a7af9bc06c84732f18873dee055176b0db70739882743d226b2fdb1c7266ccde"
+      },
+      {
+        "file": "19_same_name_check.svg",
+        "sha256": "31f3b294de4ea10c8a963b59772091215e2a273353ce2455d512c687260c14a0"
+      },
+      {
+        "file": "20_comparison_matrix.svg",
+        "sha256": "3e5d2aeb46a4754c37f09e8353e4b304472720cc57609d81f38361ac00dbe5b3"
+      },
+      {
+        "file": "21_gaps_advice.svg",
+        "sha256": "f35d3eb524fe4253df61650d87bd64585ceabd49aa6aa5ff967e66ba26e7f382"
+      },
+      {
+        "file": "22_team_overview.svg",
+        "sha256": "c0c7241836a3390f92d8482c2e65465f3e64deeda6d0b5e3004a7ae45dcaab2d"
+      },
+      {
+        "file": "23_engine.svg",
+        "sha256": "9a8fe327bff6e7a1384f3a26c5885a48cece385080878c9b1de73f7da4639ca0"
+      },
+      {
+        "file": "24_assistant.svg",
+        "sha256": "09acaad4ee1674952cf035eb48026b63a2a1cd7dd8a49a55431e0c0c03d5096b"
+      },
+      {
+        "file": "25_product_factory.svg",
+        "sha256": "e1722f4b7734bf56f8e15a010157d425b40c20b1a28154bfbd4938fcd648cab9"
+      },
+      {
+        "file": "26_closing.svg",
+        "sha256": "43d4c2640e2623359c46a0f0bdc71e27140e6f1ed3d4af236d964c5ebe564f46"
+      }
+    ]
+  },
+  "summary": {
+    "total": 26,
+    "passed": 10,
+    "warnings": 16,
+    "errors": 0
+  },
+  "issue_types": {},
+  "categories": {
+    "blocking": {
+      "count": 0,
+      "issues": []
+    },
+    "introduced": {
+      "count": 29,
+      "issues": [
+        {
+          "file": "03_grilling.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p03-sidebar\"> x=820.0, y=205.0..235.0, 2 lines; <g id=\"p03-sidebar\"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "04_req_grilling_pm.svg",
+          "message": "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p04-req-grilling\"> x=64.0, y=510.0..540.0, 2 lines; <g id=\"p04-pm-skill\"> x=664.0, y=316.0..388.0, 3 lines; <g id=\"p04-pm-skill\"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "05_domain_modeling.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p05-actions\"> x=820.0, y=205.0..325.0, 5 lines; <g id=\"p05-actions\"> x=820.0, y=415.0..445.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "06_process_database.svg",
+          "message": "<text> (x=68, y=95; text='process-mapper 掐表找堵点…') exceeds <g id=\"p06-header\"> data-pptx-bounds on the horizontal axis: content (68.0, 61.0)-(1275.6, 109.0), container (48.0, 56.0)-(1232.0, 110.0), overflow horizontal 3.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.5 px per mixed char at 40px incl. headroom; ≈40 chars fit in 1184 px"
+        },
+        {
+          "file": "06_process_database.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p06-process\"> x=64.0, y=492.0..522.0, 2 lines; <g id=\"p06-database\"> x=664.0, y=492.0..522.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "08_brainstorm_mckinsey.svg",
+          "message": "<text> (x=68, y=95; text='brainstorming 没点头不准动…') exceeds <g id=\"p08-header\"> data-pptx-bounds on the horizontal axis: content (68.0, 61.0)-(1271.7, 109.0), container (48.0, 56.0)-(1232.0, 110.0), overflow horizontal 3.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈32.5 px per mixed char at 40px incl. headroom; ≈36 chars fit in 1184 px"
+        },
+        {
+          "file": "11_stage0_intake.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p11-glossary\"> x=64.0, y=320.0..440.0, 5 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "13_stage2_solution.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p13-discipline\"> x=48.0, y=492.0..522.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "14_stage3_verify.svg",
+          "message": "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p14-note:font-size None -> '18'; text[41]:font-size '18' -> None; text[42]:font-size '18' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)"
+        },
+        {
+          "file": "14_stage3_verify.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p14-hero\"> x=64.0, y=398.0..426.0, 2 lines; <g id=\"p14-note\"> x=480.0, y=392.0..422.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "15_stage4_prototype.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p15-usecases\"> x=48.0, y=170.0..410.0, 7 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "<text> (x=268, y=210; text='技能 · 12 分类（橙＝本次对比三域）') exceeds <g id=\"p18-hero\"> data-pptx-bounds on the horizontal axis: content (268.0, 186.2)-(759.2, 219.8), container (48.0, 138.0)-(748.0, 240.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈28.9 px per mixed char at 28px incl. headroom; ≈24 chars fit in 700 px"
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "<text> (x=110, y=244; text='1200') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal and vertical axis: content (72.7, 230.4)-(110.0, 249.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 2.4%, vertical 2.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px"
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "<text> (x=110, y=334; text='900') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal axis: content (82.0, 320.4)-(110.0, 339.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px"
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "<text> (x=110, y=424; text='600') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal axis: content (82.0, 410.4)-(110.0, 429.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px"
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "<text> (x=110, y=514; text='300') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal axis: content (82.0, 500.4)-(110.0, 519.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px"
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "data-pptx-replace-with marker category-counts: Native PPTX chart companion text is not visible inside the fallback marker and may appear only after --native-charts-and-tables: '技能广场技能清单.xlsx · Sheet1 分类透视'. Keep companion metadata aligned with visible chart annotations. (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "18_platform_overview.svg",
+          "message": "data-pptx-replace-with marker category-counts: Native PPTX chart visible text not projected: '原型可视化'. Use categories/data labels/axis labels/legend or companion text. For formatted value labels, set data_labels.number_format to match the fallback. (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "19_same_name_check.svg",
+          "message": "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p19-diff\"> x=664.0, y=210.0..240.0, 2 lines; <g id=\"p19-diff\"> x=664.0, y=390.0..420.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "21_gaps_advice.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p21-advice\"> x=48.0, y=472.0..502.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "22_team_overview.svg",
+          "message": "<text> (x=48, y=70; text='PART 4 · 本团队技能广告') exceeds <g id=\"p22-header\"> data-pptx-bounds on the vertical axis: content (48.0, 54.7)-(270.5, 76.3), container (48.0, 56.0)-(1232.0, 146.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "23_engine.svg",
+          "message": "<text> (x=168, y=210; text='Gate① 业务签字') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (100.3, 194.7)-(235.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "23_engine.svg",
+          "message": "<text> (x=404, y=210; text='Gate② 内部评审') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (336.3, 194.7)-(471.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "23_engine.svg",
+          "message": "<text> (x=640, y=210; text='Gate③ 干系人确认') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (562.8, 194.7)-(717.2, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "23_engine.svg",
+          "message": "<text> (x=876, y=210; text='Gate④ 技术评审') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (808.3, 194.7)-(943.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "23_engine.svg",
+          "message": "<text> (x=1112, y=210; text='Gate⑤ 双签基线') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (1044.3, 194.7)-(1179.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+        },
+        {
+          "file": "23_engine.svg",
+          "message": "data-pptx-replace-with marker engine-before-after: Native PPTX chart companion text is not visible inside the fallback marker and may appear only after --native-charts-and-tables: '案例-需求工程数字化引擎（工作日；现状调研取区间中值3）'. Keep companion metadata aligned with visible chart annotations. (blocks --native-charts-and-tables export)"
+        },
+        {
+          "file": "24_assistant.svg",
+          "message": "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p24-distill\"> x=64.0, y=206.0..296.0, 4 lines; <g id=\"p24-wiki\"> x=466.0, y=206.0..296.0, 4 lines; <g id=\"p24-script\"> x=868.0, y=206.0..296.0, 4 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        },
+        {
+          "file": "25_product_factory.svg",
+          "message": "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p25-backfill\"> x=664.0, y=366.0..396.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+        }
+      ]
+    },
+    "inherited": {
+      "count": 0,
+      "issues": []
+    },
+    "source-import": {
+      "count": 0,
+      "summary": {
+        "warning_count": 0,
+        "by_code": {}
+      }
+    }
+  },
+  "drift": {
+    "colors": {},
+    "fonts": {},
+    "sizes": {}
+  },
+  "carrier_receipt": {
+    "scope": "informational-not-a-quota",
+    "pages": 26,
+    "totals": {
+      "text_elements": 628,
+      "image_placements": 1,
+      "icons": 16,
+      "svg_geometry_elements": 281,
+      "preset_shapes": 22,
+      "page_frame_elements": 28,
+      "marker_uses": 0,
+      "inline_emphasis_runs": 13,
+      "gradient_uses": 1,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "pages_with": {
+      "images": 1,
+      "icons": 7,
+      "presets": 6,
+      "charts": 2,
+      "tables": 5,
+      "formulas": 1,
+      "inline_emphasis_runs": 11,
+      "gradient_uses": 1,
+      "filter_uses": 0,
+      "text_effects": 0
+    },
+    "relationship_pages": 26,
+    "geometry_elements": {
+      "circle": 22,
+      "ellipse": 0,
+      "line": 51,
+      "path": 0,
+      "polygon": 0,
+      "polyline": 0,
+      "rect": 208
+    },
+    "preset_names": {
+      "chevron": 16,
+      "downArrow": 4,
+      "rightArrow": 2
+    },
+    "native_objects": {
+      "chart": 2,
+      "formula_block": 1,
+      "formula_inline": 0,
+      "other": 0,
+      "table": 5
+    },
+    "image_page_max_frame_share_range": [
+      0.2377,
+      0.2377
+    ]
+  },
+  "project_issues": {
+    "template": [],
+    "animation": [],
+    "illustration": [],
+    "communication_trace": [],
+    "pptx_structure": []
+  },
+  "files": [
+    {
+      "file": "01_cover.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\01_cover.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 11,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 1,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 2,
+            "preset_names": {
+              "downArrow": 2
+            },
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 11,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "92e67c0a902bcb7ec553450efb24c4e73a011c3723370150787de7b90f308b65"
+    },
+    {
+      "file": "02_skill_map.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\02_skill_map.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 31,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 2,
+            "preset_names": {
+              "rightArrow": 2
+            },
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 31,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "fa07c68f52dbdfa97b539ee257417500a58c5f3156a7582596b3ecfdadaf948e"
+    },
+    {
+      "file": "03_grilling.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\03_grilling.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p03-sidebar\"> x=820.0, y=205.0..235.0, 2 lines; <g id=\"p03-sidebar\"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 10,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 2,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 2,
+            "preset_names": {
+              "downArrow": 2
+            },
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "4a33fe35f099906eaf66a1dbdd961d5e834bb50c90088fe546b25481be43ee47"
+    },
+    {
+      "file": "04_req_grilling_pm.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\04_req_grilling_pm.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p04-req-grilling\"> x=64.0, y=510.0..540.0, 2 lines; <g id=\"p04-pm-skill\"> x=664.0, y=316.0..388.0, 3 lines; <g id=\"p04-pm-skill\"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 27,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 5,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 27,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "0199a8a0a125547059ee99edbc90a3a1337f438e5b6f48bb42b299b5fc1179c1"
+    },
+    {
+      "file": "05_domain_modeling.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\05_domain_modeling.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p05-actions\"> x=820.0, y=205.0..325.0, 5 lines; <g id=\"p05-actions\"> x=820.0, y=415.0..445.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "84c4924319fcc5a2af0cd9d293bd913e88d4d099a4b59552febc9e7fd37a22d9"
+    },
+    {
+      "file": "06_process_database.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\06_process_database.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=68, y=95; text='process-mapper 掐表找堵点…') exceeds <g id=\"p06-header\"> data-pptx-bounds on the horizontal axis: content (68.0, 61.0)-(1275.6, 109.0), container (48.0, 56.0)-(1232.0, 110.0), overflow horizontal 3.7%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈29.5 px per mixed char at 40px incl. headroom; ≈40 chars fit in 1184 px",
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p06-process\"> x=64.0, y=492.0..522.0, 2 lines; <g id=\"p06-database\"> x=664.0, y=492.0..522.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 23,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 23,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "b2b7572786de519868bd65b2562935ac448e1b0d879b0933b6e2971134b4f746"
+    },
+    {
+      "file": "07_speckit.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\07_speckit.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 6,
+            "preset_names": {
+              "chevron": 6
+            },
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "4d12d7212816f8e4a749920ac02da266f956c2d83b6ced8955f6c395079863bd"
+    },
+    {
+      "file": "08_brainstorm_mckinsey.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\08_brainstorm_mckinsey.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=68, y=95; text='brainstorming 没点头不准动…') exceeds <g id=\"p08-header\"> data-pptx-bounds on the horizontal axis: content (68.0, 61.0)-(1271.7, 109.0), container (48.0, 56.0)-(1232.0, 110.0), overflow horizontal 3.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈32.5 px per mixed char at 40px incl. headroom; ≈36 chars fit in 1184 px"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 22,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 22,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "e7bd5901129c67c1dbdabbe01765644a189134e9ab96758d1ea0065c50e91733"
+    },
+    {
+      "file": "09_benchmark_intro.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\09_benchmark_intro.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 19,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 2,
+              "circle": 3,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 19,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "b8795ca104e18343c9594e671a770c560d913c7ddaf1aaee70ba61703ccc7281"
+    },
+    {
+      "file": "10_seven_stages.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\10_seven_stages.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 30,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 9,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 30,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "c47351b12d55267420364e9313f51719b2275ff64c616cea39ef0274bb83df0f"
+    },
+    {
+      "file": "11_stage0_intake.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\11_stage0_intake.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p11-glossary\"> x=64.0, y=320.0..440.0, 5 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 18,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 1,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 18,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "fa3ccb38f2f102515581492bc2fec530209b841abbac50ce53614d58b0eeaaf9"
+    },
+    {
+      "file": "12_stage1_grilling.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\12_stage1_grilling.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 46,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 11,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 8,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 46,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "602de9a8f97b6b6a38352789156da34b0e4a9aadabda51e9e23831c82857d5df"
+    },
+    {
+      "file": "13_stage2_solution.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\13_stage2_solution.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p13-discipline\"> x=48.0, y=492.0..522.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 27,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 10,
+              "circle": 6,
+              "ellipse": 0,
+              "line": 1,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 1,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 27,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "f8217880304aba7982beb9f2d6f2a841b8910c96189bb417fda2281e40b08021"
+    },
+    {
+      "file": "14_stage3_verify.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\14_stage3_verify.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p14-note:font-size None -> '18'; text[41]:font-size '18' -> None; text[42]:font-size '18' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)",
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p14-hero\"> x=64.0, y=398.0..426.0, 2 lines; <g id=\"p14-note\"> x=480.0, y=392.0..422.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 28,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 5,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Consolas, Microsoft YaHei, monospace",
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 28,
+        "tspan_elements": 2
+      },
+      "passed": true,
+      "source_sha256": "c33050d869c644339dc5db645d6760b76199b93d6b047d9578aa069e9c1c34b0"
+    },
+    {
+      "file": "15_stage4_prototype.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\15_stage4_prototype.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p15-usecases\"> x=48.0, y=170.0..410.0, 7 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 13,
+          "images": {
+            "placements": 1,
+            "files": [
+              "prototype-s1-benchmark-query.png"
+            ],
+            "max_frame_share": 0.2377
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 13,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "d462135bc68e2ad498833b74b0b6eb74bf56869fa2614863260257912505a5db"
+    },
+    {
+      "file": "16_stage5_report.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\16_stage5_report.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 13,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "5d14c2116bb6815eb9da08271de3bd8234bc3946b39e8338bfb6f659cd5f8e55"
+    },
+    {
+      "file": "17_stage67_prd.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\17_stage67_prd.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 29,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 2,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 4,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 29,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "a8981065167371af16abdcc2d76166ffc8c0425f9028047188faaa081d4f962e"
+    },
+    {
+      "file": "18_platform_overview.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\18_platform_overview.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=268, y=210; text='技能 · 12 分类（橙＝本次对比三域）') exceeds <g id=\"p18-hero\"> data-pptx-bounds on the horizontal axis: content (268.0, 186.2)-(759.2, 219.8), container (48.0, 138.0)-(748.0, 240.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈28.9 px per mixed char at 28px incl. headroom; ≈24 chars fit in 700 px",
+        "<text> (x=110, y=244; text='1200') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal and vertical axis: content (72.7, 230.4)-(110.0, 249.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 2.4%, vertical 2.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px",
+        "<text> (x=110, y=334; text='900') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal axis: content (82.0, 320.4)-(110.0, 339.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px",
+        "<text> (x=110, y=424; text='600') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal axis: content (82.0, 410.4)-(110.0, 429.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px",
+        "<text> (x=110, y=514; text='300') exceeds <g id=\"category-counts\"> data-pptx-bounds on the horizontal axis: content (82.0, 500.4)-(110.0, 519.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px",
+        "data-pptx-replace-with marker category-counts: Native PPTX chart companion text is not visible inside the fallback marker and may appear only after --native-charts-and-tables: '技能广场技能清单.xlsx · Sheet1 分类透视'. Keep companion metadata aligned with visible chart annotations. (blocks --native-charts-and-tables export)",
+        "data-pptx-replace-with marker category-counts: Native PPTX chart visible text not projected: '原型可视化'. Use categories/data labels/axis labels/legend or companion text. For formatted value labels, set data_labels.number_format to match the fallback. (blocks --native-charts-and-tables export)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 35,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 13,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 6,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 35,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "a7af9bc06c84732f18873dee055176b0db70739882743d226b2fdb1c7266ccde"
+    },
+    {
+      "file": "19_same_name_check.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\19_same_name_check.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p19-diff\"> x=664.0, y=210.0..240.0, 2 lines; <g id=\"p19-diff\"> x=664.0, y=390.0..420.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 21,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 6,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 21,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "31f3b294de4ea10c8a963b59772091215e2a273353ce2455d512c687260c14a0"
+    },
+    {
+      "file": "20_comparison_matrix.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\20_comparison_matrix.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 43,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 7,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 10,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 1,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 43,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "3e5d2aeb46a4754c37f09e8353e4b304472720cc57609d81f38361ac00dbe5b3"
+    },
+    {
+      "file": "21_gaps_advice.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\21_gaps_advice.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p21-advice\"> x=48.0, y=472.0..502.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 11,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "f35d3eb524fe4253df61650d87bd64585ceabd49aa6aa5ff967e66ba26e7f382"
+    },
+    {
+      "file": "22_team_overview.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\22_team_overview.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=48, y=70; text='PART 4 · 本团队技能广告') exceeds <g id=\"p22-header\"> data-pptx-bounds on the vertical axis: content (48.0, 54.7)-(270.5, 76.3), container (48.0, 56.0)-(1232.0, 146.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 17,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 3,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 8,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 17,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "c0c7241836a3390f92d8482c2e65465f3e64deeda6d0b5e3004a7ae45dcaab2d"
+    },
+    {
+      "file": "23_engine.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\23_engine.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "<text> (x=168, y=210; text='Gate① 业务签字') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (100.3, 194.7)-(235.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=404, y=210; text='Gate② 内部评审') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (336.3, 194.7)-(471.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=640, y=210; text='Gate③ 干系人确认') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (562.8, 194.7)-(717.2, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=876, y=210; text='Gate④ 技术评审') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (808.3, 194.7)-(943.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "<text> (x=1112, y=210; text='Gate⑤ 双签基线') exceeds <g id=\"p23-sop\"> data-pptx-bounds on the vertical axis: content (1044.3, 194.7)-(1179.7, 216.3), container (48.0, 125.0)-(1232.0, 215.0), overflow horizontal 0.0%, vertical 1.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text",
+        "data-pptx-replace-with marker engine-before-after: Native PPTX chart companion text is not visible inside the fallback marker and may appear only after --native-charts-and-tables: '案例-需求工程数字化引擎（工作日；现状调研取区间中值3）'. Keep companion metadata aligned with visible chart annotations. (blocks --native-charts-and-tables export)"
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 37,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 3,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 17,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 5,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 5,
+            "preset_names": {
+              "chevron": 5
+            },
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 1,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 37,
+        "tspan_elements": 3
+      },
+      "passed": true,
+      "source_sha256": "9a8fe327bff6e7a1384f3a26c5885a48cece385080878c9b1de73f7da4639ca0"
+    },
+    {
+      "file": "24_assistant.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\24_assistant.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p24-distill\"> x=64.0, y=206.0..296.0, 4 lines; <g id=\"p24-wiki\"> x=466.0, y=206.0..296.0, 4 lines; <g id=\"p24-script\"> x=868.0, y=206.0..296.0, 4 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 25,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 12,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 25,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "09acaad4ee1674952cf035eb48026b63a2a1cd7dd8a49a55431e0c0c03d5096b"
+    },
+    {
+      "file": "25_product_factory.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\25_product_factory.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [
+        "Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id=\"p25-backfill\"> x=664.0, y=366.0..396.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy=\"0\". Keep semantically independent text frames separate."
+      ],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 20,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 1,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 9,
+              "circle": 0,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 5,
+            "preset_names": {
+              "chevron": 5
+            },
+            "page_frame_elements": 1,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 20,
+        "tspan_elements": 1
+      },
+      "passed": true,
+      "source_sha256": "e1722f4b7734bf56f8e15a010157d425b40c20b1a28154bfbd4938fcd648cab9"
+    },
+    {
+      "file": "26_closing.svg",
+      "path": "D:\\Download\\Python\\projects\\req-skills-share_20261204\\svg_output\\26_closing.svg",
+      "exists": true,
+      "errors": [],
+      "warnings": [],
+      "info": {
+        "viewbox": "0 0 1280 720",
+        "carrier_receipt": {
+          "text_elements": 14,
+          "images": {
+            "placements": 0,
+            "files": [],
+            "max_frame_share": 0.0
+          },
+          "icons": 0,
+          "effects": {
+            "inline_emphasis_runs": 0,
+            "gradient_uses": 0,
+            "filter_uses": 0,
+            "text_effects": 0
+          },
+          "geometry": {
+            "svg_elements": {
+              "rect": 3,
+              "circle": 4,
+              "ellipse": 0,
+              "line": 0,
+              "polyline": 0,
+              "polygon": 0,
+              "path": 0
+            },
+            "preset_shapes": 0,
+            "preset_names": {},
+            "page_frame_elements": 2,
+            "marker_uses": {
+              "start": 0,
+              "mid": 0,
+              "end": 0
+            }
+          },
+          "native_objects": {
+            "chart": 0,
+            "table": 0,
+            "formula_block": 0,
+            "formula_inline": 0,
+            "other": 0
+          }
+        },
+        "fonts": [
+          "Microsoft YaHei, Arial, sans-serif"
+        ],
+        "text_elements": 14,
+        "tspan_elements": 0
+      },
+      "passed": true,
+      "source_sha256": "43d4c2640e2623359c46a0f0bdc71e27140e6f1ed3d4af236d964c5ebe564f46"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <g id="p05-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300" />
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">domain-modeling：同一个词只有一个意思</text>
+  </g>
+  <g id="p05-assets" data-pptx-bounds="48 130 712 340">
+    <g id="p05-glossary">
+      <rect x="48" y="130" width="712" height="150" rx="4" fill="#F4F7FB" />
+      <rect x="48" y="130" width="6" height="150" fill="#003366" />
+      <!-- icon: tabler-outline/book -->
+  <g transform="translate(70, 146) scale(1.33333)" fill="none" stroke="#003366" stroke-width="2">
+    <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+    <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+    <path d="M3 6l0 13" />
+    <path d="M12 6l0 13" />
+    <path d="M21 6l0 13" />
+  </g>
+      <text x="114" y="170" font-size="28" font-weight="bold" fill="#003366">GLOSSARY.md 术语表</text>
+      <text x="70" y="210" font-size="18" fill="#5A6B7E">词条带 Avoid 禁用叫法；术语冲突当场质疑</text>
+      <text x="70" y="238" font-size="18" fill="#5A6B7E">模糊词锐化：account 是 Customer 还是 User？</text>
+    </g>
+    <g id="p05-adr">
+      <rect x="48" y="300" width="712" height="150" rx="4" fill="#F4F7FB" />
+      <rect x="48" y="300" width="6" height="150" fill="#2E75B6" />
+      <!-- icon: tabler-outline/file-text -->
+  <g transform="translate(70, 316) scale(1.33333)" fill="none" stroke="#2E75B6" stroke-width="2">
+    <path d="M14 3v4a1 1 0 0 0 1 1h4" />
+    <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" />
+    <path d="M9 9l1 0" />
+    <path d="M9 13l6 0" />
+    <path d="M9 17l6 0" />
+  </g>
+      <text x="114" y="340" font-size="28" font-weight="bold" fill="#003366">ADR 决策记录</text>
+      <text x="70" y="380" font-size="18" fill="#5A6B7E">三条件：难逆转 + 无上下文会困惑 + 真实权衡</text>
+      <text x="70" y="408" font-size="18" fill="#5A6B7E">三者缺一就不写，避免记录泛滥</text>
+    </g>
+  </g>
+  <g id="p05-actions" data-pptx-bounds="800 130 432 340">
+    <rect x="800" y="130" width="432" height="340" rx="4" fill="#F4F7FB" />
+    <text x="820" y="170" font-size="28" font-weight="bold" fill="#003366">五个动作</text>
+    <text x="820" y="205" font-size="18" fill="#212A35">术语冲突当场质疑</text>
+    <text x="820" y="235" font-size="18" fill="#212A35">模糊词锐化</text>
+    <text x="820" y="265" font-size="18" fill="#212A35">边缘场景压力测试概念边界</text>
+    <text x="820" y="295" font-size="18" fill="#212A35">与代码交叉验证</text>
+    <text x="820" y="325" font-size="18" fill="#212A35">敲定即时写入、不攒批</text>
+    <line x1="820" y1="345" x2="1212" y2="345" stroke="#D5DEE8" stroke-width="1" />
+    <text x="820" y="380" font-size="28" font-weight="bold" fill="#003366">本机实证</text>
+    <text x="820" y="415" font-size="18" fill="#212A35">基准 VBA 黑话定死（万份收益连乘等）</text>
+    <text x="820" y="445" font-size="18" fill="#212A35">产品画像"三层而非两层"ADR</text>
+  </g>
+  <g id="p05-teaser" data-pptx-bounds="48 490 1184 50">
+    <rect x="48" y="490" width="1184" height="50" fill="#F08300" fill-opacity="0.08" />
+    <text x="64" y="522" font-size="28" fill="#212A35">低成本的长线投资：收益在<tspan fill="#F08300" font-weight="bold">长周期项目</tspan>显性化</text>
+  </g>
+  <g id="p05-footer" data-pptx-bounds="48 650 1184 22" fill="#5A6B7E" font-size="16">
+    <text x="48" y="666">来源：Top3Skill详解 · domain-modeling（mattpocock/skills ★330k · 已装）</text>
+    <text x="1232" y="666" text-anchor="end">05</text>
+  </g>
+</svg>

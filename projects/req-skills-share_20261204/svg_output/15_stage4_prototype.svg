@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="p15-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300"/>
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">阶段4：16 屏线框+高保真，原型↔方案双向同步</text>
+  </g>
+  <g id="p15-usecases" data-pptx-bounds="48 130 560 400">
+    <text x="48" y="170" font-size="24" fill="#212A35">uc-001 基准查询</text>
+    <text x="48" y="210" font-size="24" fill="#212A35">uc-002 指数库</text>
+    <text x="48" y="250" font-size="24" fill="#212A35">uc-003 配置明细</text>
+    <text x="48" y="290" font-size="24" fill="#212A35">uc-004 配置审批</text>
+    <text x="48" y="330" font-size="24" fill="#212A35">uc-005 配置删除</text>
+    <text x="48" y="370" font-size="24" fill="#212A35">uc-006 行情查询</text>
+    <text x="48" y="410" font-size="24" fill="#212A35">uc-007 行情维护</text>
+    <text x="48" y="452" font-size="18" fill="#5A6B7E">7 用例流 × 16 屏线框+高保真双版</text>
+    <text x="48" y="482" font-size="18" fill="#F08300">纪律：原型↔方案双向同步、互引章节号</text>
+  </g>
+  <g id="p15-prototype" data-pptx-bounds="640 130 592 400">
+    <image href="../images/prototype-s1-benchmark-query.png" x="640" y="130" width="592" height="370" preserveAspectRatio="xMidYMid meet"/>
+    <rect x="640" y="130" width="592" height="370" fill="none" stroke="#D5DEE8" stroke-width="1"/>
+    <text x="640" y="520" font-size="18" fill="#5A6B7E">s1 基准查询高保真原型（界面示例数据，非验算底稿）</text>
+  </g>
+  <g id="p15-footer" data-pptx-bounds="48 650 1184 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：ux-flows/（wireframes + mockups + design-system）· Playwright 实截</text>
+    <text x="1232" y="666" text-anchor="end">15</text>
+  </g>
+</svg>

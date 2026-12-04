@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <g id="p03-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300" />
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">grilling：每题带推荐答案，问到 frontier 清空</text>
+  </g>
+  <g id="p03-loop" data-pptx-bounds="48 130 712 340">
+    <g id="p03-step-inventory">
+      <rect x="48" y="130" width="712" height="80" rx="4" fill="#F4F7FB" />
+      <rect x="48" y="130" width="6" height="80" fill="#003366" />
+      <text x="70" y="165" font-size="28" font-weight="bold" fill="#003366">盘点已知</text>
+      <text x="70" y="195" font-size="18" fill="#5A6B7E">事实 / 假设 / 未定 分三栏汇报，能自查的派子代理去查</text>
+    </g>
+    <g id="p03-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="388 212 32 34" fill="#2E75B6" stroke="none">
+      <path d="M 388 230 L 396 230 L 396 212 L 412 212 L 412 230 L 420 230 L 404 246 Z" />
+    </g>
+    <g id="p03-step-frontier">
+      <rect x="48" y="250" width="712" height="80" rx="4" fill="#F4F7FB" />
+      <rect x="48" y="250" width="6" height="80" fill="#2E75B6" />
+      <text x="70" y="285" font-size="28" font-weight="bold" fill="#003366">逐轮追问</text>
+      <text x="70" y="315" font-size="18" fill="#5A6B7E">每轮只问前沿、整批发出、每题附推荐；答完前沿外扩</text>
+    </g>
+    <g id="p03-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="downArrow" data-pptx-frame="388 332 32 34" fill="#2E75B6" stroke="none">
+      <path d="M 388 350 L 396 350 L 396 332 L 412 332 L 412 350 L 420 350 L 404 366 Z" />
+    </g>
+    <g id="p03-step-close">
+      <rect x="48" y="370" width="712" height="80" rx="4" fill="#F4F7FB" />
+      <rect x="48" y="370" width="6" height="80" fill="#F08300" />
+      <text x="70" y="405" font-size="28" font-weight="bold" fill="#003366">收口</text>
+      <text x="70" y="435" font-size="18" fill="#5A6B7E">frontier 清空才算共识 → 产出决策记录 + 挂账清单</text>
+    </g>
+  </g>
+  <g id="p03-sidebar" data-pptx-bounds="800 130 432 340">
+    <rect x="800" y="130" width="432" height="340" rx="4" fill="#F4F7FB" />
+    <text x="820" y="170" font-size="28" font-weight="bold" fill="#003366">分工铁律</text>
+    <text x="820" y="205" font-size="18" fill="#212A35">查事实 = AI（派子代理去查）</text>
+    <text x="820" y="235" font-size="18" fill="#212A35">做决策 = 用户（逐题批复）</text>
+    <line x1="820" y1="255" x2="1212" y2="255" stroke="#D5DEE8" stroke-width="1" />
+    <text x="820" y="290" font-size="28" font-weight="bold" fill="#003366">使用提醒</text>
+    <text x="820" y="325" font-size="18" fill="#212A35">不产出代码；共识前不动手</text>
+    <text x="820" y="355" font-size="18" fill="#212A35">整批发题，预留答题时间</text>
+    <line x1="820" y1="375" x2="1212" y2="375" stroke="#D5DEE8" stroke-width="1" />
+    <text x="820" y="410" font-size="18" fill="#5A6B7E">mattpocock/skills ★330k · 已装</text>
+  </g>
+  <g id="p03-teaser" data-pptx-bounds="48 490 1184 50">
+    <rect x="48" y="490" width="1184" height="50" fill="#F08300" fill-opacity="0.08" />
+    <text x="64" y="522" font-size="28" fill="#212A35">实证预告：业绩比较基准项目 <tspan fill="#F08300" font-weight="bold">47 题</tspan> 两轮问空（Part2 展开）</text>
+  </g>
+  <g id="p03-footer" data-pptx-bounds="48 650 1184 22" fill="#5A6B7E" font-size="16">
+    <text x="48" y="666">来源：Top3Skill详解 · grilling（mattpocock/skills）</text>
+    <text x="1232" y="666" text-anchor="end">03</text>
+  </g>
+</svg>

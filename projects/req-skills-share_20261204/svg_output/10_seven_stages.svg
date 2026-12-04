@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="p10-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300"/>
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">七阶段全链路：每阶段都有落盘产物</text>
+  </g>
+  <g id="stage-map" data-pptx-replace-with="table" data-pptx-bounds="48 150 1184 436" data-pptx-fallback-sha256="c385783e763e5041fa75dc13570f1723b039ade539cc1882879ebfe3a1b060e6">
+    <metadata type="application/json"><![CDATA[
+      {"schema":"ppt-master.semantic-table.v2","x":48,"y":150,"width":1184,"height":436,"name":"stage-map",
+       "column_widths":[200,480,504],"row_heights":[44,49,49,49,49,49,49,49,49],
+       "defaults":{"cell":{"font_size":18,"valign":"middle","padding":{"left":10,"top":6,"right":10,"bottom":6},"borders":{"left":{"style":"none"},"right":{"style":"none"},"top":{"style":"solid","color":"#D5DEE8","width":1},"bottom":{"style":"solid","color":"#D5DEE8","width":1}}}},
+       "style":{"font_family":"Microsoft YaHei, Arial, sans-serif","font_size":18,"header_font_size":18,"band_row":false,"header_fill":"#003366","header_text":"#FFFFFF","body_text":"#212A35"},
+       "columns":[{"text":"阶段","fill":"#003366","color":"#FFFFFF","bold":true,"align":"l"},{"text":"主力 skill","fill":"#003366","color":"#FFFFFF","bold":true,"align":"l"},{"text":"落盘产物","fill":"#003366","color":"#FFFFFF","bold":true,"align":"l"}],
+       "rows":[
+        [{"text":"0 接件与解读","bold":true,"font_size":24},{"text":"xlsx · pdf · docx · agent-reach"},{"text":"项目目录＋旧工具/监管解读"}],
+        [{"text":"1 需求拷问","bold":true,"font_size":24,"fill":"#F4F7FB"},{"text":"grilling＋题库","fill":"#F4F7FB"},{"text":"澄清定稿＋C 表","fill":"#F4F7FB"}],
+        [{"text":"2 方案撰写","bold":true,"font_size":24},{"text":"docx＋八章模板"},{"text":"业务解决方案 docx"}],
+        [{"text":"3 实盘验算","bold":true,"font_size":24,"fill":"#F4F7FB"},{"text":"xlsx＋Python decimal","fill":"#F4F7FB"},{"text":"真实产品样例 xlsx","fill":"#F4F7FB"}],
+        [{"text":"4 原型与 UX","bold":true,"font_size":24},{"text":"frontend-design · ux-flow · ui-ux"},{"text":"界面原型＋用例流"}],
+        [{"text":"5 图示与汇报","bold":true,"font_size":24,"fill":"#F4F7FB"},{"text":"图示四车道＋PPT 四件","fill":"#F4F7FB"},{"text":"图＋汇报 PPT","fill":"#F4F7FB"}],
+        [{"text":"6 PRD 与交接","bold":true,"font_size":24},{"text":"product-manager · speckit"},{"text":"PRD → 开发工单"}],
+        [{"text":"7 复盘资产化","bold":true,"font_size":24,"fill":"#F4F7FB"},{"text":"commit","fill":"#F4F7FB"},{"text":"题库/模板回填","fill":"#F4F7FB"}]
+       ]}
+    ]]></metadata>
+    <rect x="48" y="150" width="1184" height="44" fill="#003366"/>
+    <text x="64" y="178" font-size="18" font-weight="bold" fill="#FFFFFF">阶段</text>
+    <text x="264" y="178" font-size="18" font-weight="bold" fill="#FFFFFF">主力 skill</text>
+    <text x="744" y="178" font-size="18" font-weight="bold" fill="#FFFFFF">落盘产物</text>
+    <rect x="48" y="243" width="1184" height="49" fill="#F4F7FB"/>
+    <rect x="48" y="341" width="1184" height="49" fill="#F4F7FB"/>
+    <rect x="48" y="439" width="1184" height="49" fill="#F4F7FB"/>
+    <rect x="48" y="537" width="1184" height="49" fill="#F4F7FB"/>
+    <line x1="48" y1="194" x2="1232" y2="194" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="243" x2="1232" y2="243" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="292" x2="1232" y2="292" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="341" x2="1232" y2="341" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="390" x2="1232" y2="390" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="439" x2="1232" y2="439" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="488" x2="1232" y2="488" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="537" x2="1232" y2="537" stroke="#D5DEE8" stroke-width="1"/>
+    <line x1="48" y1="586" x2="1232" y2="586" stroke="#D5DEE8" stroke-width="1"/>
+    <text x="64" y="224" font-size="24" font-weight="bold" fill="#212A35">0 接件与解读</text>
+    <text x="264" y="224" font-size="18" fill="#212A35">xlsx · pdf · docx · agent-reach</text>
+    <text x="744" y="224" font-size="18" fill="#212A35">项目目录＋旧工具/监管解读</text>
+    <text x="64" y="273" font-size="24" font-weight="bold" fill="#212A35">1 需求拷问</text>
+    <text x="264" y="273" font-size="18" fill="#212A35">grilling＋题库</text>
+    <text x="744" y="273" font-size="18" fill="#212A35">澄清定稿＋C 表</text>
+    <text x="64" y="322" font-size="24" font-weight="bold" fill="#212A35">2 方案撰写</text>
+    <text x="264" y="322" font-size="18" fill="#212A35">docx＋八章模板</text>
+    <text x="744" y="322" font-size="18" fill="#212A35">业务解决方案 docx</text>
+    <text x="64" y="371" font-size="24" font-weight="bold" fill="#212A35">3 实盘验算</text>
+    <text x="264" y="371" font-size="18" fill="#212A35">xlsx＋Python decimal</text>
+    <text x="744" y="371" font-size="18" fill="#212A35">真实产品样例 xlsx</text>
+    <text x="64" y="420" font-size="24" font-weight="bold" fill="#212A35">4 原型与 UX</text>
+    <text x="264" y="420" font-size="18" fill="#212A35">frontend-design · ux-flow · ui-ux</text>
+    <text x="744" y="420" font-size="18" fill="#212A35">界面原型＋用例流</text>
+    <text x="64" y="469" font-size="24" font-weight="bold" fill="#212A35">5 图示与汇报</text>
+    <text x="264" y="469" font-size="18" fill="#212A35">图示四车道＋PPT 四件</text>
+    <text x="744" y="469" font-size="18" fill="#212A35">图＋汇报 PPT</text>
+    <text x="64" y="518" font-size="24" font-weight="bold" fill="#212A35">6 PRD 与交接</text>
+    <text x="264" y="518" font-size="18" fill="#212A35">product-manager · speckit</text>
+    <text x="744" y="518" font-size="18" fill="#212A35">PRD → 开发工单</text>
+    <text x="64" y="567" font-size="24" font-weight="bold" fill="#212A35">7 复盘资产化</text>
+    <text x="264" y="567" font-size="18" fill="#212A35">commit</text>
+    <text x="744" y="567" font-size="18" fill="#212A35">题库/模板回填</text>
+  </g>
+  <g id="p10-footer" data-pptx-bounds="48 650 1184 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：docs/项目分析流程.md（2026-11-24）· 隔月接手不丢线靠每阶段落盘</text>
+    <text x="1232" y="666" text-anchor="end">10</text>
+  </g>
+</svg>

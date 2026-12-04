@@ -1,0 +1,435 @@
+
+=== 2026-12-04T03:05:28.825Z NOTE id=e22f26b164cf ===
+Project initialized: profile=default; path=D:\Download\Python\projects\req-skills-share_20261204
+
+=== 2026-12-04T03:05:57.505Z PYTHON run=e49192594394 ===
+cwd: D:\Download\Python\项目\临时工作目录\_ppt_share_extract
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/project_manager.py", "import-sources", "D:/Download/Python/projects/req-skills-share_20261204", "PPT大纲.md", "top3详解.md", "案例-需求工程数字化引擎.md", "案例-保险需求分析助理.md", "案例-AI产品工厂.md", "技能广场清单.txt", "三分类摘要.txt", "archify-三域top3.md", "archify-基准实战.md", "d:/Download/Python/项目/业绩比较基准/业绩比较基准收益率统一计算与披露业务解决方案v2.9.md", "d:/Download/Python/项目/业绩比较基准/业绩比较基准项目-业务澄清问题清单-合并定稿.md", "d:/Download/Python/docs/项目分析流程.md", "d:/Download/Python/docs/需求拷问题库.md", "d:/Download/Python/项目/业绩比较基准/流程图/每日计算与披露流程-swimlane.md", "d:/Download/Python/项目/业绩比较基准/阶段性汇报/业绩比较基准-阶段性汇报_DummyPages_20261123.md"]
+stdout:
+  [OK] Imported sources into: D:/Download/Python/projects/req-skills-share_20261204
+=== 2026-12-04T03:06:00.546Z END run=e49192594394 elapsed_ms=3040 output_lines=36 retained=1 omitted=35 ===
+
+=== 2026-12-04T03:08:50.186Z PYTHON run=3865d2cfb89e ===
+cwd: D:\Download\Python\项目\临时工作目录\_ppt_share_extract
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/project_manager.py", "import-sources", "D:/Download/Python/projects/req-skills-share_20261204", "xlsx摘录.md"]
+stdout:
+  [OK] Imported sources into: D:/Download/Python/projects/req-skills-share_20261204
+=== 2026-12-04T03:08:51.291Z END run=3865d2cfb89e elapsed_ms=1105 output_lines=5 retained=1 omitted=4 ===
+
+=== 2026-12-04T03:08:51.639Z PYTHON run=7bbe9d640cdf ===
+cwd: D:\Download\Python\项目\临时工作目录\_ppt_share_extract
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/analyze_images.py", "D:/Download/Python/projects/req-skills-share_20261204/images"]
+stdout:
+  [REPORT] Image analysis CSV: D:\Download\Python\projects\req-skills-share_20261204\analysis\image_analysis.csv
+=== 2026-12-04T03:08:51.800Z END run=7bbe9d640cdf elapsed_ms=160 output_lines=19 retained=1 omitted=18 ===
+
+=== 2026-12-04T03:10:59.258Z PYTHON run=ad0883292759 ===
+cwd: d:\Download\Python\项目\临时工作目录\_ppt_share_extract
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "D:/Download/Python/projects/req-skills-share_20261204", "--daemon"]
+stderr:
+  [11:10:59] [ERROR] confirm_ui: invalid Stage 1 recommendations: [Errno 2] No such file or directory: 'D:\\Download\\Python\\projects\\req-skills-share_20261204\\confirm_ui\\recommendations.stage1.json'
+=== 2026-12-04T03:10:59.424Z END run=ad0883292759 elapsed_ms=166 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-04T03:11:12.848Z PYTHON run=df14f28c5d3d ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "D:/Download/Python/projects/req-skills-share_20261204", "--daemon"]
+stderr:
+  [11:11:13] [INFO] confirm_ui: log: D:\Download\Python\projects\req-skills-share_20261204\confirm_ui\server.log
+  [11:11:16] [INFO] confirm_ui: started confirm UI in background: http://127.0.0.1:5050 (pid=21768)
+  [11:11:16] [INFO] confirm_ui: browser launch request accepted by OS: http://127.0.0.1:5050
+=== 2026-12-04T03:11:16.274Z END run=df14f28c5d3d elapsed_ms=3425 output_lines=3 retained=3 omitted=0 ===
+
+=== 2026-12-04T03:11:44.487Z PYTHON run=9921fbcb7da5 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "D:/Download/Python/projects/req-skills-share_20261204", "--wait-only", "--wait-stage", "stage1"]
+stderr:
+  [11:11:44] [INFO] confirm_ui: waiting for browser confirmation stage=stage1...
+  [11:21:35] [ERROR] confirm_ui: timed out waiting for confirmation stage=stage1 — the page may still be open; re-check D:\Download\Python\projects\req-skills-share_20261204\confirm_ui\result.json before falling back to chat
+=== 2026-12-04T03:21:35.204Z END run=9921fbcb7da5 elapsed_ms=590717 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-04T03:29:05.742Z PYTHON run=51a197893983 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/confirm_ui/server.py", "D:/Download/Python/projects/req-skills-share_20261204", "--shutdown"]
+stderr:
+  [11:29:05] [INFO] confirm_ui: no confirm server running — nothing to stop
+=== 2026-12-04T03:29:05.745Z END run=51a197893983 elapsed_ms=3 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-04T03:42:08.798Z PYTHON run=b4c2a0e521b5 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/icon_sync.py", "D:/Download/Python/projects/req-skills-share_20261204", "tabler-outline/message-question", "tabler-outline/book", "tabler-outline/chart-bar", "tabler-outline/database", "tabler-outline/file-text", "tabler-outline/bulb", "tabler-outline/presentation", "tabler-outline/list-check", "tabler-outline/search", "tabler-outline/users", "tabler-outline/alert-triangle", "tabler-outline/check", "tabler-outline/arrow-right", "tabler-outline/clock", "tabler-outline/shield", "tabler-outline/git-branch", "tabler-outline/target", "tabler-outline/tool", "tabler-outline/stack", "tabler-outline/send"]
+stderr:
+  [OK] 20 icon(s) in D:\Download\Python\projects\req-skills-share_20261204\icons:
+       + tabler-outline/message-question
+       + tabler-outline/book
+       + tabler-outline/chart-bar
+       + tabler-outline/database
+       + tabler-outline/file-text
+       + tabler-outline/bulb
+       + tabler-outline/presentation
+       + tabler-outline/list-check
+stderr-tail:
+       + tabler-outline/target
+       + tabler-outline/tool
+       + tabler-outline/stack
+       + tabler-outline/send
+=== 2026-12-04T03:42:08.875Z END run=b4c2a0e521b5 elapsed_ms=77 output_lines=21 retained=13 omitted=8 ===
+
+=== 2026-12-04T03:45:04.058Z PYTHON run=1633a79d89d8 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/project_manager.py", "validate", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-12-04T03:45:05.281Z END run=1633a79d89d8 elapsed_ms=1222 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-12-04T03:50:14.072Z PYTHON run=8889ba45662c ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/text_measure.py", "calibrate", "D:/Download/Python/projects/req-skills-share_20261204", "--outline"]
+=== 2026-12-04T03:50:14.515Z END run=8889ba45662c elapsed_ms=442 output_lines=22 retained=0 omitted=22 ===
+
+=== 2026-12-04T03:50:38.370Z PYTHON run=83f6452efdda ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_editor/server.py", "D:/Download/Python/projects/req-skills-share_20261204", "--live", "--daemon"]
+stderr:
+  [11:50:39] [INFO] svg_editor: started live preview in background: http://127.0.0.1:6060 (pid=40592)
+  [11:50:39] [INFO] svg_editor: log: D:\Download\Python\projects\req-skills-share_20261204\live_preview\server.log
+  [11:50:39] [INFO] svg_editor: browser launch request accepted by OS: http://127.0.0.1:6060
+=== 2026-12-04T03:50:39.994Z END run=83f6452efdda elapsed_ms=1623 output_lines=3 retained=3 omitted=0 ===
+
+=== 2026-12-04T04:07:01.408Z PYTHON run=234a35094221 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "D:/Download/Python/projects/req-skills-share_20261204", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 02_skill_map.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p02-footer:fill None -> '#5A6B7E'; p02-footer:font-size None -> '16'; text[57]:fill '#5A6B7E' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] 2 ungrouped top-level Slide-local element(s) in svg_output (<line> #7, <line> #9); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [WARN] 03_grilling.svg - Passed (with warnings)
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 1 (20%)
+    [WARN] With warnings: 4 (80%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 8        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 105 | images: 0 | icons: 8
+    Geometry: SVG elements 56 | native presets 0 | page-frame elements 6 | marker uses 6
+  [REPORT] JSON quality report exported: D:\Download\Python\projects\req-skills-share_20261204\validation\svg_quality_early_report.json
+=== 2026-12-04T04:07:03.320Z END run=234a35094221 elapsed_ms=1911 output_lines=46 retained=19 omitted=27 ===
+
+=== 2026-12-04T04:07:39.638Z PYTHON run=6029d970f3e0 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+=== 2026-12-04T04:07:39.725Z END run=6029d970f3e0 elapsed_ms=87 output_lines=18 retained=0 omitted=18 ===
+
+=== 2026-12-04T05:54:34.675Z PYTHON run=a9acd93cb15b ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/compact_svg_styles.py", "D:/Download/Python/projects/req-skills-share_20261204/svg_output", "--inplace"]
+=== 2026-12-04T05:54:34.699Z END run=a9acd93cb15b elapsed_ms=23 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-04T05:54:34.938Z PYTHON run=fc166ac78005 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "D:/Download/Python/projects/req-skills-share_20261204", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 03_grilling.svg - Passed (with warnings)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p03-sidebar"> x=820.0, y=205.0..235.0, 2 lines; <g id="p03-sidebar"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 04_req_grilling_pm.svg - Passed (with warnings)
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="p04-req-grilling"> x=64.0, y=510.0..540.0, 2 lines; <g id="p04-pm-skill"> x=664.0, y=316.0..388.0, 3 lines; <g id="p04-pm-skill"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 2 (40%)
+    [WARN] With warnings: 3 (60%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 3        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 105 | images: 0 | icons: 8
+    Geometry: SVG elements 50 | native presets 6 | page-frame elements 6 | marker uses 0
+  [REPORT] JSON quality report exported: D:\Download\Python\projects\req-skills-share_20261204\validation\svg_quality_early_report.json
+=== 2026-12-04T05:54:36.927Z END run=fc166ac78005 elapsed_ms=1989 output_lines=41 retained=19 omitted=22 ===
+
+=== 2026-12-04T05:59:44.902Z PYTHON run=f4b552dbc13c ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+=== 2026-12-04T05:59:44.964Z END run=f4b552dbc13c elapsed_ms=62 output_lines=18 retained=0 omitted=18 ===
+
+=== 2026-12-04T06:07:59.790Z PYTHON run=a7d1e542aabb ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "D:/Download/Python/projects/req-skills-share_20261204/svg_output/10_seven_stages.svg", "--write"]
+stderr:
+  Error: 10_seven_stages.svg: invalid table marker stage-map: Native PPTX object requires numeric table left padding
+=== 2026-12-04T06:07:59.794Z END run=a7d1e542aabb elapsed_ms=3 output_lines=2 retained=1 omitted=1 ===
+
+=== 2026-12-04T06:16:12.791Z PYTHON run=54b079b15f17 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "D:/Download/Python/projects/req-skills-share_20261204/svg_output/10_seven_stages.svg", "--write"]
+=== 2026-12-04T06:16:12.798Z END run=54b079b15f17 elapsed_ms=6 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-04T06:32:09.272Z PYTHON run=122fa3c47a6b ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "D:/Download/Python/projects/req-skills-share_20261204/svg_output/12_stage1_grilling.svg", "--write"]
+=== 2026-12-04T06:32:09.298Z END run=122fa3c47a6b elapsed_ms=26 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-04T06:32:10.144Z PYTHON run=40c820778128 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "D:/Download/Python/projects/req-skills-share_20261204/svg_output/14_stage3_verify.svg", "--write"]
+=== 2026-12-04T06:32:10.150Z END run=40c820778128 elapsed_ms=6 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-04T06:44:18.345Z PYTHON run=4ac29ac72cb1 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+=== 2026-12-04T06:44:18.407Z END run=4ac29ac72cb1 elapsed_ms=62 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-12-04T06:52:26.315Z PYTHON run=7d777d980adf ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+=== 2026-12-04T06:52:26.419Z END run=7d777d980adf elapsed_ms=103 output_lines=15 retained=0 omitted=15 ===
+
+=== 2026-12-04T06:56:27.195Z PYTHON run=b402ff6f451c ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "D:/Download/Python/projects/req-skills-share_20261204/svg_output", "--write"]
+=== 2026-12-04T06:56:27.265Z END run=b402ff6f451c elapsed_ms=70 output_lines=27 retained=0 omitted=27 ===
+
+=== 2026-12-04T06:56:27.949Z PYTHON run=0d24bb577116 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "D:/Download/Python/projects/req-skills-share_20261204", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 03_grilling.svg - Passed (with warnings)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p03-sidebar"> x=820.0, y=205.0..235.0, 2 lines; <g id="p03-sidebar"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 04_req_grilling_pm.svg - Passed (with warnings)
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="p04-req-grilling"> x=64.0, y=510.0..540.0, 2 lines; <g id="p04-pm-skill"> x=664.0, y=316.0..388.0, 3 lines; <g id="p04-pm-skill"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 14_stage3_verify.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=230; text='60.8622%') exceeds <g id="p14-hero"> data-pptx-bounds on the horizontal axis: content (48.0, 158.6)-(478.1, 259.4), container (48.0, 130.0)-(448.0, 470.0), overflow horizontal 7.5%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈53.8 px per Latin char at 84px incl. headroom; ≈7 chars fit in 400 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p14-note:font-size None -> '18'; text[36]:font-size '18' -> None; text[37]:font-size '18' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p14-hero"> x=64.0, y=398.0..426.0, 2 lines; <g id="p14-note"> x=480.0, y=392.0..422.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 15_stage4_prototype.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+  [ERROR] 18_platform_overview.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=120; text='轻羽技能广场：平台不是空白') exceeds <g id="p18-header"> data-pptx-bounds on the vertical axis: content (48.0, 79.2)-(709.4, 136.8), container (48.0, 56.0)-(1232.0, 126.0), overflow horizontal 0.0%, vertical 15.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+     [ERROR] <text> (x=48, y=210; text='2469') exceeds <g id="p18-hero"> data-pptx-bounds on the vertical axis: content (48.0, 138.6)-(253.7, 239.4), container (48.0, 139.0)-(748.0, 219.0), overflow horizontal 0.0%, vertical 25.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p18-header:font-weight None -> 'bold'; text[4]:font-weight 'bold' -> None; text[5]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text> (x=48, y=70; text='PART 3 · 轻羽平台对比') exceeds <g id="p18-header"> data-pptx-bounds on the vertical axis: content (48.0, 54.7)-(251.4, 76.3), container (48.0, 56.0)-(1232.0, 126.0), overflow horizontal 0.0%, vertical 1.9% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+     [WARN] <text> (x=268, y=210; text='技能 · 12 分类（橙＝本次对比三域）') exceeds <g id="p18-hero"> data-pptx-bounds on the horizontal axis: content (268.0, 186.2)-(759.2, 219.8), container (48.0, 139.0)-(748.0, 219.0), overflow horizontal 1.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈28.9 px per mixed char at 28px incl. headroom; ≈24 chars fit in 700 px
+     [WARN] <text> (x=110, y=244; text='1200') exceeds <g id="category-counts"> data-pptx-bounds on the horizontal and vertical axis: content (72.7, 230.4)-(110.0, 249.6), container (100.0, 240.0)-(1232.0, 630.0), overflow horizontal 2.4%, vertical 2.5% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈9.3 px per Latin char at 16px incl. headroom; ≈121 chars fit in 1132 px
+  [ERROR] 26_closing.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=120; text='下个项目照着用：四条行动＋资源指引') exceeds <g id="p26-header"> data-pptx-bounds on the vertical axis: content (48.0, 79.2)-(913.0, 136.8), container (48.0, 56.0)-(1232.0, 126.0), overflow horizontal 0.0%, vertical 15.4% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (3 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p26-header:font-weight None -> 'bold'; text[5]:font-weight 'bold' -> None; text[6]:font-weight 'bold' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] <text> (x=48, y=70; text='收束 · 行动建议') exceeds <g id="p26-header"> data-pptx-bounds on the vertical axis: content (48.0, 54.7)-(185.5, 76.3), container (48.0, 56.0)-(1232.0, 126.0), overflow horizontal 0.0%, vertical 1.9% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+     [WARN] <text> (x=64, y=456; text='资源：GitHub 九技能仓库（spec…') exceeds <g id="p26-resources"> data-pptx-bounds on the horizontal axis: content (64.0, 440.7)-(1248.2, 462.3), container (48.0, 420.0)-(1232.0, 480.0), overflow horizontal 1.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈13.3 px per mixed char at 18px incl. headroom; ≈88 chars fit in 1184 px
+  [SUMMARY] Check Summary
+  Total files: 26
+    [OK] Fully passed: 8 (30%)
+    [WARN] With warnings: 15 (57%)
+    [ERROR] With errors: 3 (11%)
+  Provenance categories:
+    blocking: 4          hard findings; gate also requires exit 0
+    introduced: 38       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 26 | text: 624 | images: 1 | icons: 16
+    Geometry: SVG elements 281 | native presets 22 | page-frame elements 28 | marker uses 0
+    Effects: inline emphasis 13 (pages 11) | gradients 1 (pages 1) | filters 0 (pages 0) | text effects 0 (pages 0)
+  [REPORT] JSON quality report exported: D:\Download\Python\projects\req-skills-share_20261204\validation\svg_quality_report.json
+=== 2026-12-04T06:56:31.060Z END run=0d24bb577116 elapsed_ms=3110 output_lines=125 retained=41 omitted=84 ===
+
+=== 2026-12-04T07:00:49.142Z PYTHON run=238d6a18c9f8 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/compact_svg_styles.py", "svg_output", "--inplace"]
+=== 2026-12-04T07:00:49.197Z END run=238d6a18c9f8 elapsed_ms=54 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-04T07:00:50.150Z PYTHON run=0e91b4be1b2c ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "svg_output", "--write"]
+=== 2026-12-04T07:00:50.189Z END run=0e91b4be1b2c elapsed_ms=39 output_lines=27 retained=0 omitted=27 ===
+
+=== 2026-12-04T07:00:50.510Z PYTHON run=a536a69d0efe ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "D:/Download/Python/projects/req-skills-share_20261204", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 03_grilling.svg - Passed (with warnings)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p03-sidebar"> x=820.0, y=205.0..235.0, 2 lines; <g id="p03-sidebar"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 04_req_grilling_pm.svg - Passed (with warnings)
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="p04-req-grilling"> x=64.0, y=510.0..540.0, 2 lines; <g id="p04-pm-skill"> x=664.0, y=316.0..388.0, 3 lines; <g id="p04-pm-skill"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [SUMMARY] Check Summary
+  Total files: 26
+    [OK] Fully passed: 10 (38%)
+    [WARN] With warnings: 16 (61%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 28       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 26 | text: 624 | images: 1 | icons: 16
+    Geometry: SVG elements 281 | native presets 22 | page-frame elements 28 | marker uses 0
+  [REPORT] JSON quality report exported: D:\Download\Python\projects\req-skills-share_20261204\validation\svg_quality_report.json
+=== 2026-12-04T07:00:53.595Z END run=a536a69d0efe elapsed_ms=3085 output_lines=109 retained=19 omitted=90 ===
+
+=== 2026-12-04T07:01:49.694Z PYTHON run=6725ef550c13 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_position_calculator.py", "calc", "bar", "--data", "其他:1095,需求管理:377,系统设计:200,测试质控:192,代码管控:186,文档提效:131,投产运维:72,原型与可视化:63,知识问答:57,项目风控:36,SQL优化:31,智能体编排:29", "--area", "120,240,1200,600", "--gap-width", "150", "--value-range=0,1200"]
+=== 2026-12-04T07:01:49.926Z END run=6725ef550c13 elapsed_ms=232 output_lines=19 retained=0 omitted=19 ===
+
+=== 2026-12-04T07:02:06.290Z PYTHON run=b357b7aee7bb ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_position_calculator.py", "calc", "bar", "--data", "需求收集:4,现状调研:6,筛选评估:2,方案设计:5,文档撰写:2", "--area", "120,270,1200,540", "--gap-width", "150", "--value-range=0,6"]
+=== 2026-12-04T07:02:06.754Z END run=b357b7aee7bb elapsed_ms=464 output_lines=12 retained=0 omitted=12 ===
+
+=== 2026-12-04T07:02:07.466Z PYTHON run=48f70a85b333 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_position_calculator.py", "calc", "bar", "--data", "需求收集:2,现状调研:3,筛选评估:0.5,方案设计:2,文档撰写:1", "--area", "120,270,1200,540", "--gap-width", "150", "--value-range=0,6"]
+=== 2026-12-04T07:02:07.706Z END run=48f70a85b333 elapsed_ms=239 output_lines=12 retained=0 omitted=12 ===
+
+=== 2026-12-04T07:12:54.942Z PYTHON run=d984d5d2c036 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/total_md_split.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 26/26 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-04T07:12:55.035Z END run=d984d5d2c036 elapsed_ms=92 output_lines=35 retained=3 omitted=32 ===
+
+=== 2026-12-04T07:13:21.264Z PYTHON run=7092751669c7 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/finalize_svg.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [OK] 01_cover.svg (3 icons)
+  [OK] Done!
+=== 2026-12-04T07:13:22.176Z END run=7092751669c7 elapsed_ms=912 output_lines=19 retained=2 omitted=17 ===
+
+=== 2026-12-04T07:13:35.877Z PYTHON run=01261afdad09 ===
+cwd: d:\Download\Python\项目
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_to_pptx.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [Done] Saved: D:\Download\Python\projects\req-skills-share_20261204\exports\req-skills-share_20261204_151338.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=26 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=28
+    [PPTX] D:\Download\Python\projects\req-skills-share_20261204\exports\req-skills-share_20261204_151338.pptx
+    [REPORT] D:\Download\Python\projects\req-skills-share_20261204\validation\req-skills-share_20261204_151338.report.json
+=== 2026-12-04T07:13:40.684Z END run=01261afdad09 elapsed_ms=4807 output_lines=88 retained=5 omitted=83 ===
+
+=== 2026-12-04T07:26:00.563Z PYTHON run=0e0cb36c1cfa ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "svg_output/14_stage3_verify.svg", "--write"]
+=== 2026-12-04T07:26:00.574Z END run=0e0cb36c1cfa elapsed_ms=11 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-04T07:26:00.884Z PYTHON run=4d4e8a1c405d ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "D:/Download/Python/projects/req-skills-share_20261204", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 03_grilling.svg - Passed (with warnings)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p03-sidebar"> x=820.0, y=205.0..235.0, 2 lines; <g id="p03-sidebar"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 04_req_grilling_pm.svg - Passed (with warnings)
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="p04-req-grilling"> x=64.0, y=510.0..540.0, 2 lines; <g id="p04-pm-skill"> x=664.0, y=316.0..388.0, 3 lines; <g id="p04-pm-skill"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [ERROR] 14_stage3_verify.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=48, y=270; text='全期基准累计增长率2019-10-11 …') exceeds <g id="p14-hero"> data-pptx-bounds on the horizontal axis: content (48.0, 254.7)-(507.8, 302.3), container (48.0, 130.0)-(478.0, 470.0), overflow horizontal 6.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈13.5 px per mixed char at 18px incl. headroom; ≈31 chars fit in 430 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (4 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): p14-note:font-size None -> '18'; text[40]:font-size '18' -> None; text[41]:font-size '18' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p14-hero"> x=64.0, y=398.0..426.0, 2 lines; <g id="p14-note"> x=480.0, y=392.0..422.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 15_stage4_prototype.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+  [SUMMARY] Check Summary
+  Total files: 26
+    [OK] Fully passed: 10 (38%)
+    [WARN] With warnings: 15 (57%)
+    [ERROR] With errors: 1 (3%)
+  Provenance categories:
+    blocking: 1          hard findings; gate also requires exit 0
+    introduced: 29       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 26 | text: 628 | images: 1 | icons: 16
+    Geometry: SVG elements 281 | native presets 22 | page-frame elements 28 | marker uses 0
+  [REPORT] JSON quality report exported: D:\Download\Python\projects\req-skills-share_20261204\validation\svg_quality_report.json
+=== 2026-12-04T07:26:03.768Z END run=4d4e8a1c405d elapsed_ms=2884 output_lines=113 retained=26 omitted=87 ===
+
+=== 2026-12-04T07:39:14.628Z PYTHON run=e9972216a7e2 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/total_md_split.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 26/26 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-04T07:39:14.689Z END run=e9972216a7e2 elapsed_ms=61 output_lines=35 retained=3 omitted=32 ===
+
+=== 2026-12-04T07:39:14.978Z PYTHON run=d0be2864695b ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/finalize_svg.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [OK] 01_cover.svg (3 icons)
+  [OK] Done!
+=== 2026-12-04T07:39:15.899Z END run=d0be2864695b elapsed_ms=921 output_lines=19 retained=2 omitted=17 ===
+
+=== 2026-12-04T07:39:16.239Z PYTHON run=cd337ddc1035 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_to_pptx.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stderr:
+  Error: default release export requires a passing final SVG quality report for the current svg_output/; found failed.
+  Run: python3 skills/ppt-master/scripts/svg_quality_checker.py "D:\Download\Python\projects\req-skills-share_20261204" --canonical-authoring --stage final --json
+=== 2026-12-04T07:39:17.981Z END run=cd337ddc1035 elapsed_ms=1742 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-04T07:41:22.853Z PYTHON run=ed143ac7e2bd ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/stamp_native_fallbacks.py", "svg_output/14_stage3_verify.svg", "--write"]
+=== 2026-12-04T07:41:22.859Z END run=ed143ac7e2bd elapsed_ms=6 output_lines=2 retained=0 omitted=2 ===
+
+=== 2026-12-04T07:41:23.205Z PYTHON run=11a54bcec8db ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_quality_checker.py", "D:/Download/Python/projects/req-skills-share_20261204", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_cover.svg - Passed
+  [WARN] 03_grilling.svg - Passed (with warnings)
+     [WARN] Detected 2 paragraph-like line run(s) split across sibling <text> elements (<g id="p03-sidebar"> x=820.0, y=205.0..235.0, 2 lines; <g id="p03-sidebar"> x=820.0, y=325.0..355.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [WARN] 04_req_grilling_pm.svg - Passed (with warnings)
+     [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="p04-req-grilling"> x=64.0, y=510.0..540.0, 2 lines; <g id="p04-pm-skill"> x=664.0, y=316.0..388.0, 3 lines; <g id="p04-pm-skill"> x=664.0, y=510.0..540.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+  [SUMMARY] Check Summary
+  Total files: 26
+    [OK] Fully passed: 10 (38%)
+    [WARN] With warnings: 16 (61%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 29       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 26 | text: 628 | images: 1 | icons: 16
+    Geometry: SVG elements 281 | native presets 22 | page-frame elements 28 | marker uses 0
+  [REPORT] JSON quality report exported: D:\Download\Python\projects\req-skills-share_20261204\validation\svg_quality_report.json
+=== 2026-12-04T07:41:26.169Z END run=11a54bcec8db elapsed_ms=2963 output_lines=110 retained=19 omitted=91 ===
+
+=== 2026-12-04T07:41:26.687Z PYTHON run=27056e974a13 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/finalize_svg.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [OK] 01_cover.svg (3 icons)
+  [OK] Done!
+=== 2026-12-04T07:41:27.613Z END run=27056e974a13 elapsed_ms=926 output_lines=19 retained=2 omitted=17 ===
+
+=== 2026-12-04T07:41:27.950Z PYTHON run=ece2cebc8761 ===
+cwd: D:\Download\Python\projects\req-skills-share_20261204
+argv: ["C:\\Users\\jhlw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/jhlw/.claude/skills/ppt-master/scripts/svg_to_pptx.py", "D:/Download/Python/projects/req-skills-share_20261204"]
+stdout:
+  [Done] Saved: D:\Download\Python\projects\req-skills-share_20261204\exports\req-skills-share_20261204_154129.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=passed slides=26 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_introduced_warnings=29
+    [PPTX] D:\Download\Python\projects\req-skills-share_20261204\exports\req-skills-share_20261204_154129.pptx
+    [REPORT] D:\Download\Python\projects\req-skills-share_20261204\validation\req-skills-share_20261204_154129.report.json
+=== 2026-12-04T07:41:31.687Z END run=ece2cebc8761 elapsed_ms=3736 output_lines=88 retained=5 omitted=83 ===

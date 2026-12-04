@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="p25-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300"/>
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">产品工厂：四模块分治，每字段带取值+出处，缺失显式回补</text>
+  </g>
+  <g id="p25-pipeline" data-pptx-bounds="48 125 1184 80">
+    <g id="p25-ch-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="48 140 240 50" fill="#003366" stroke="none">
+      <path d="M 48 140 L 263 140 L 288 165 L 263 190 L 48 190 L 73 165 Z"/>
+    </g>
+    <g id="p25-ch-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="284 140 240 50" fill="#003366" stroke="none">
+      <path d="M 284 140 L 499 140 L 524 165 L 499 190 L 284 190 L 309 165 Z"/>
+    </g>
+    <g id="p25-ch-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="520 140 240 50" fill="#003366" stroke="none">
+      <path d="M 520 140 L 735 140 L 760 165 L 735 190 L 520 190 L 545 165 Z"/>
+    </g>
+    <g id="p25-ch-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="756 140 240 50" fill="#2E75B6" stroke="none">
+      <path d="M 756 140 L 971 140 L 996 165 L 971 190 L 756 190 L 781 165 Z"/>
+    </g>
+    <g id="p25-ch-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="992 140 240 50" fill="#F08300" stroke="none">
+      <path d="M 992 140 L 1207 140 L 1232 165 L 1207 190 L 992 190 L 1017 165 Z"/>
+    </g>
+    <text x="168" y="171" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">参数提取</text>
+    <text x="404" y="171" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">模块分类</text>
+    <text x="640" y="171" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">规格生成</text>
+    <text x="876" y="171" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">人工审核</text>
+    <text x="1112" y="171" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">模板填写</text>
+  </g>
+  <g id="p25-modules" data-pptx-bounds="48 220 1184 40">
+    <rect x="48" y="220" width="280" height="40" rx="4" fill="#F4F7FB"/>
+    <text x="188" y="246" font-size="18" fill="#003366" text-anchor="middle">基础层</text>
+    <rect x="352" y="220" width="280" height="40" rx="4" fill="#F4F7FB"/>
+    <text x="492" y="246" font-size="18" fill="#003366" text-anchor="middle">运营层</text>
+    <rect x="656" y="220" width="280" height="40" rx="4" fill="#F4F7FB"/>
+    <text x="796" y="246" font-size="18" fill="#003366" text-anchor="middle">渠道层</text>
+    <rect x="960" y="220" width="272" height="40" rx="4" fill="#F4F7FB"/>
+    <text x="1096" y="246" font-size="18" fill="#003366" text-anchor="middle">财务层</text>
+  </g>
+  <g id="p25-hero" data-pptx-bounds="48 290 576 180">
+    <rect x="48" y="290" width="576" height="180" rx="4" fill="#F4F7FB"/>
+    <text x="64" y="360" font-size="40" font-weight="bold" fill="#F08300">2–3 天 → 约 1 天</text>
+    <text x="64" y="396" font-size="18" fill="#5A6B7E">装配型产品需求规格整理耗时</text>
+    <text x="64" y="430" font-size="18" fill="#212A35">每字段：取值 + 出处（材料名+章节）+ 模块归属</text>
+  </g>
+  <g id="p25-backfill" data-pptx-bounds="648 290 584 180">
+    <rect x="648" y="290" width="584" height="180" rx="4" fill="#F4F7FB"/>
+    <text x="664" y="330" font-size="28" font-weight="bold" fill="#003366">回补机制：不臆造</text>
+    <text x="664" y="366" font-size="18" fill="#212A35">缺失显式标"待确认"入回补清单</text>
+    <text x="664" y="396" font-size="18" fill="#212A35">DDYL 案例识别 10 项材料缺失</text>
+    <text x="664" y="426" font-size="18" fill="#5A6B7E">05 条款参数基准约束阈值/校准值</text>
+  </g>
+  <g id="p25-quote" data-pptx-bounds="48 490 1184 50">
+    <rect x="48" y="490" width="1184" height="50" fill="#F08300" fill-opacity="0.08"/>
+    <text x="64" y="522" font-size="28" fill="#212A35">AI 要知道什么时候说不知道；<tspan fill="#F08300" font-weight="bold">化整为零比一步到位可靠</tspan></text>
+  </g>
+  <g id="p25-footer" data-pptx-bounds="48 650 1184 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：AI驱动保险产品工厂需求规格智能生成 · 先平铺后嵌套渐进推进</text>
+    <text x="1232" y="666" text-anchor="end">25</text>
+  </g>
+</svg>

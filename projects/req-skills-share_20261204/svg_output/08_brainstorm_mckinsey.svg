@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="p08-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300"/>
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">brainstorming 没点头不准动手，mckinsey 先定结论再填数据</text>
+  </g>
+  <g id="p08-brainstorm" data-pptx-bounds="48 130 576 440">
+    <rect x="48" y="130" width="576" height="50" fill="#003366"/>
+    <text x="64" y="163" font-size="28" font-weight="bold" fill="#FFFFFF">brainstorming · 硬门禁</text>
+    <rect x="48" y="200" width="576" height="90" fill="#F08300" fill-opacity="0.08"/>
+    <text x="64" y="232" font-size="28" fill="#212A35">HARD-GATE：完整描述获批前<tspan x="64" dy="34">禁写代码 / 禁搭脚手架 / 禁装依赖</tspan></text>
+    <text x="64" y="330" font-size="24" font-weight="bold" fill="#212A35">回放确认</text>
+    <text x="64" y="356" font-size="18" fill="#5A6B7E">200–300 字复述，理解偏了当场纠正</text>
+    <text x="64" y="396" font-size="24" font-weight="bold" fill="#212A35">每条消息只问一个问题</text>
+    <text x="64" y="422" font-size="18" fill="#5A6B7E">先让对方描述，再给菜单</text>
+    <text x="64" y="470" font-size="28" fill="#F08300" font-weight="bold">"听起来同意了"不算同意</text>
+    <text x="64" y="522" font-size="18" fill="#5A6B7E">obra/superpowers ★324k · 已装 v7.0.0</text>
+  </g>
+  <g id="p08-mckinsey" data-pptx-bounds="648 130 584 440">
+    <rect x="648" y="130" width="584" height="50" fill="#2E75B6"/>
+    <text x="664" y="163" font-size="28" font-weight="bold" fill="#FFFFFF">mckinsey-consultant-11</text>
+    <text x="664" y="212" font-size="24" font-weight="bold" fill="#212A35">三阶段 8 步</text>
+    <text x="664" y="238" font-size="18" fill="#5A6B7E">问题拆解 → 设计方案 → 逐页生成</text>
+    <text x="664" y="278" font-size="24" font-weight="bold" fill="#212A35">MECE + Issue Tree</text>
+    <text x="664" y="304" font-size="18" fill="#5A6B7E">假设驱动：先猜答案再找证据</text>
+    <text x="664" y="344" font-size="24" font-weight="bold" fill="#212A35">Dummy Page</text>
+    <text x="664" y="370" font-size="18" fill="#5A6B7E">每页先定结论句、再定图表位</text>
+    <text x="664" y="410" font-size="24" font-weight="bold" fill="#212A35">渐进式披露</text>
+    <text x="664" y="436" font-size="18" fill="#5A6B7E">SKILL.md 只留导航，省 70% 上下文</text>
+    <text x="664" y="478" font-size="18" fill="#5A6B7E">提醒：单轮 90–110 分钟，排好时间预算</text>
+    <text x="664" y="522" font-size="18" fill="#5A6B7E">fleurytian/awesome-claude-skills ★330 · 前麦肯锡顾问</text>
+  </g>
+  <g id="p08-footer" data-pptx-bounds="48 650 1184 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：Top3Skill详解 · 方案设计 Top3 之二三</text>
+    <text x="1232" y="666" text-anchor="end">08</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="section">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <g id="p09-intro" data-pptx-bounds="48 80 792 200" font-weight="bold">
+    <text x="48" y="100" font-size="18" fill="#F08300">PART 2 · 业绩比较基准实战</text>
+    <text x="48" y="180" font-size="48" fill="#003366">业绩比较基准：<tspan x="48" dy="60">从 VBA 手工到统一计算披露</tspan></text>
+  </g>
+  <g id="p09-background" data-pptx-bounds="48 280 792 60">
+    <text x="48" y="312" font-size="28" fill="#212A35">A股基金业绩数据更新靠 VBA 手工跑 → 统一计算与披露系统</text>
+  </g>
+  <g id="p09-goals" data-pptx-bounds="48 360 792 180">
+    <circle cx="64" cy="380" r="14" fill="#003366" />
+    <text x="64" y="386" font-size="18" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="92" y="388" font-size="24" fill="#212A35">计算基准收益率</text>
+    <circle cx="64" cy="430" r="14" fill="#2E75B6" />
+    <text x="64" y="436" font-size="18" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="92" y="438" font-size="24" fill="#212A35">估值系统取净值</text>
+    <circle cx="64" cy="480" r="14" fill="#F08300" />
+    <text x="64" y="486" font-size="18" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="92" y="488" font-size="24" fill="#212A35">推送官网 + APP</text>
+    <text x="92" y="524" font-size="18" fill="#5A6B7E">三条业务目标 · 2026-10-14 业务方口述定调</text>
+  </g>
+  <g id="p09-chain" data-pptx-bounds="48 560 792 30">
+    <text x="48" y="582" font-size="18" fill="#5A6B7E">监管链：行动方案 → 基准指引第十六条 → 编报规则第 2 号</text>
+  </g>
+  <g id="p09-deadline" data-pptx-bounds="880 0 400 720">
+    <rect x="880" y="0" width="400" height="720" fill="#003366" />
+    <text x="912" y="120" font-size="18" fill="#FFFFFF" fill-opacity="0.8">监管施行时限</text>
+    <text x="912" y="200" font-size="48" font-weight="bold" fill="#F08300">2027-03-01</text>
+    <line x1="912" y1="240" x2="1248" y2="240" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1" />
+    <text x="912" y="320" font-size="28" font-weight="bold" fill="#FFFFFF">47 题口径拷问</text>
+    <text x="912" y="400" font-size="28" font-weight="bold" fill="#FFFFFF">方案十版迭代</text>
+    <text x="912" y="480" font-size="28" font-weight="bold" fill="#FFFFFF">000270 逐位吻合</text>
+    <text x="912" y="560" font-size="18" fill="#FFFFFF" fill-opacity="0.8">七阶段全链路 · 每阶段落盘产物</text>
+  </g>
+  <g id="p09-footer" data-pptx-bounds="48 650 792 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：澄清清单合并定稿 · 解决方案 v2.9</text>
+    <text x="840" y="666" text-anchor="end">09</text>
+  </g>
+</svg>

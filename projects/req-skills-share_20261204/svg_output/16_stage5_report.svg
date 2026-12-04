@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="p16-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300"/>
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">阶段5：钩子"10-08 单日 +7.798132%？"收束"逐位吻合"</text>
+  </g>
+  <g id="p16-swimlane" data-pptx-bounds="48 130 560 340">
+    <rect x="48" y="150" width="560" height="90" fill="#F4F7FB"/>
+    <text x="64" y="180" font-size="18" fill="#5A6B7E">估值系统</text>
+    <rect x="200" y="165" width="392" height="60" rx="4" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="1"/>
+    <circle cx="224" cy="195" r="12" fill="#003366"/>
+    <text x="224" y="201" font-size="16" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="248" y="201" font-size="24" fill="#212A35">取净值（对接挂 C1）</text>
+    <rect x="48" y="250" width="560" height="90" fill="#F4F7FB"/>
+    <text x="64" y="280" font-size="18" fill="#5A6B7E">本系统</text>
+    <rect x="200" y="265" width="180" height="60" rx="4" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="1"/>
+    <circle cx="224" cy="295" r="12" fill="#2E75B6"/>
+    <text x="224" y="301" font-size="16" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="248" y="301" font-size="24" fill="#212A35">日因子连乘</text>
+    <rect x="400" y="265" width="192" height="60" rx="4" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="1"/>
+    <circle cx="424" cy="295" r="12" fill="#2E75B6"/>
+    <text x="424" y="301" font-size="16" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="448" y="301" font-size="24" fill="#212A35">区间拼接</text>
+    <rect x="48" y="350" width="560" height="90" fill="#F4F7FB"/>
+    <text x="64" y="380" font-size="18" fill="#5A6B7E">官网 / APP</text>
+    <rect x="200" y="365" width="392" height="60" rx="4" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="1"/>
+    <circle cx="224" cy="395" r="12" fill="#F08300"/>
+    <text x="224" y="401" font-size="16" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="248" y="401" font-size="24" fill="#212A35">推送双端（重算即重推）</text>
+  </g>
+  <g id="p16-arc" data-pptx-bounds="648 130 584 340">
+    <rect x="648" y="150" width="584" height="90" rx="4" fill="#F4F7FB"/>
+    <text x="664" y="182" font-size="28" font-weight="bold" fill="#003366">钩子</text>
+    <text x="664" y="216" font-size="18" fill="#5A6B7E">同一份基准，10-08 单日 +7.798132%？假期8天为何全在一行</text>
+    <rect x="648" y="250" width="584" height="90" rx="4" fill="#F4F7FB"/>
+    <text x="664" y="282" font-size="28" font-weight="bold" fill="#2E75B6">定调</text>
+    <text x="664" y="316" font-size="18" fill="#5A6B7E">7 类构成 / 8 种日期情形 / 6 项全局定夺</text>
+    <rect x="648" y="350" width="584" height="90" rx="4" fill="#F4F7FB"/>
+    <text x="664" y="382" font-size="28" font-weight="bold" fill="#F08300">收束</text>
+    <text x="664" y="416" font-size="18" fill="#5A6B7E">六项定夺 + 金句"逐位吻合"</text>
+  </g>
+  <g id="p16-discipline" data-pptx-bounds="48 490 1184 50">
+    <rect x="48" y="490" width="1184" height="50" fill="#F08300" fill-opacity="0.08"/>
+    <text x="64" y="522" font-size="28" fill="#212A35">汇报必带<tspan fill="#F08300" font-weight="bold">请求定夺清单</tspan>（C6 就是汇报会后定夺的）</text>
+  </g>
+  <g id="p16-footer" data-pptx-bounds="48 650 1184 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：每日计算与披露流程-swimlane.md · 阶段性汇报 DummyPages · ppt/大纲-v1.md</text>
+    <text x="1232" y="666" text-anchor="end">16</text>
+  </g>
+</svg>

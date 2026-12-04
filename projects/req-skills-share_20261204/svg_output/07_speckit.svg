@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif" data-pptx-page-role="content">
+  <rect id="bg" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+  <g id="p07-header" data-pptx-bounds="48 56 1184 54">
+    <rect x="48" y="66" width="6" height="34" fill="#F08300"/>
+    <text x="68" y="95" font-size="40" font-weight="bold" fill="#003366">speckit：一句话需求变成可销号的任务单</text>
+  </g>
+  <g id="p07-chain" data-pptx-bounds="48 125 1160 130">
+    <text x="148" y="140" font-size="18" font-weight="bold" fill="#003366" text-anchor="middle">constitution</text>
+    <text x="340" y="140" font-size="18" font-weight="bold" fill="#003366" text-anchor="middle">specify</text>
+    <text x="532" y="140" font-size="18" font-weight="bold" fill="#003366" text-anchor="middle">clarify</text>
+    <text x="724" y="140" font-size="18" font-weight="bold" fill="#003366" text-anchor="middle">plan</text>
+    <text x="916" y="140" font-size="18" font-weight="bold" fill="#003366" text-anchor="middle">tasks</text>
+    <text x="1108" y="140" font-size="18" font-weight="bold" fill="#F08300" text-anchor="middle">issues</text>
+    <g id="p07-ch-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="48 150 200 60" fill="#003366" stroke="none">
+      <path d="M 48 150 L 218 150 L 248 180 L 218 210 L 48 210 L 78 180 Z"/>
+    </g>
+    <g id="p07-ch-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="240 150 200 60" fill="#003366" stroke="none">
+      <path d="M 240 150 L 410 150 L 440 180 L 410 210 L 240 210 L 270 180 Z"/>
+    </g>
+    <g id="p07-ch-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="432 150 200 60" fill="#003366" stroke="none">
+      <path d="M 432 150 L 602 150 L 632 180 L 602 210 L 432 210 L 462 180 Z"/>
+    </g>
+    <g id="p07-ch-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="624 150 200 60" fill="#003366" stroke="none">
+      <path d="M 624 150 L 794 150 L 824 180 L 794 210 L 624 210 L 654 180 Z"/>
+    </g>
+    <g id="p07-ch-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="816 150 200 60" fill="#003366" stroke="none">
+      <path d="M 816 150 L 986 150 L 1016 180 L 986 210 L 816 210 L 846 180 Z"/>
+    </g>
+    <g id="p07-ch-6" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="1008 150 200 60" fill="#F08300" stroke="none">
+      <path d="M 1008 150 L 1178 150 L 1208 180 L 1178 210 L 1008 210 L 1038 180 Z"/>
+    </g>
+    <text x="148" y="240" font-size="18" fill="#5A6B7E" text-anchor="middle">立规矩</text>
+    <text x="340" y="240" font-size="18" fill="#5A6B7E" text-anchor="middle">写规格</text>
+    <text x="532" y="240" font-size="18" fill="#5A6B7E" text-anchor="middle">答疑回填</text>
+    <text x="724" y="240" font-size="18" fill="#5A6B7E" text-anchor="middle">技术方案</text>
+    <text x="916" y="240" font-size="18" fill="#5A6B7E" text-anchor="middle">任务清单</text>
+    <text x="1108" y="240" font-size="18" fill="#5A6B7E" text-anchor="middle">转 Issues 销号</text>
+  </g>
+  <g id="p07-disk" data-pptx-bounds="48 300 576 120">
+    <rect x="48" y="300" width="576" height="120" rx="4" fill="#F4F7FB"/>
+    <use data-icon="tabler-outline/stack" x="64" y="316" width="32" height="32" fill="#003366" stroke-width="2"/>
+    <text x="108" y="340" font-size="28" font-weight="bold" fill="#003366">每步落盘 specs/</text>
+    <text x="64" y="380" font-size="18" fill="#5A6B7E">git 可管、跨会话不丢上下文、任何环节可审计回溯</text>
+  </g>
+  <g id="p07-proof" data-pptx-bounds="648 300 584 120">
+    <rect x="648" y="300" width="584" height="120" rx="4" fill="#F4F7FB"/>
+    <use data-icon="tabler-outline/list-check" x="664" y="316" width="32" height="32" fill="#2E75B6" stroke-width="2"/>
+    <text x="708" y="340" font-size="28" font-weight="bold" fill="#003366">本机实证</text>
+    <text x="664" y="380" font-size="18" fill="#5A6B7E">净收入比例录入：工单 #1–#7 闭环，跨周跨会话不衰减</text>
+  </g>
+  <g id="p07-warn" data-pptx-bounds="48 440 1184 60">
+    <rect x="48" y="440" width="1184" height="60" fill="#F08300" fill-opacity="0.08"/>
+    <text x="64" y="478" font-size="28" fill="#212A35">不替代业务调研；<tspan fill="#F08300" font-weight="bold">clarify 别跳过</tspan>（否则开放问题变沉默假设）</text>
+  </g>
+  <g id="p07-star" data-pptx-bounds="48 520 1184 30">
+    <text x="48" y="542" font-size="18" fill="#5A6B7E">github/spec-kit ★151k · GitHub 官方 · 已装 specify-cli v1.0.8（SDD 事实标准）</text>
+  </g>
+  <g id="p07-footer" data-pptx-bounds="48 650 1184 22" font-size="16" fill="#5A6B7E">
+    <text x="48" y="666">来源：Top3Skill详解 · 方案设计 Top3 之一</text>
+    <text x="1232" y="666" text-anchor="end">07</text>
+  </g>
+</svg>

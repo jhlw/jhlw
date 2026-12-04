@@ -1,0 +1,1 @@
+同名核查有惊喜：平台已经吸收了一批开源同源技能。brainstorming 在其他类里，描述就是 superpowers 原文；archify、prototype、image-to-code、excalidraw 都在原型与可视化类，与 GitHub 同源。但有一个陷阱：ui-ux-pro-max 同名不同物，平台版是银行竞品 UI/UX 分析，本地版是设计智能管风格库和设计系统，用前一定看清描述别按名字选。还有近亲：frontend-skill 和文绘原型接近 frontend-design，线框图生成接近 ux-flow-designer 的线框侧。总体看，九个技能里只有 brainstorming 同名上架，其余要靠相关技能或补装。
